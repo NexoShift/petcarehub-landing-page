@@ -15,8 +15,8 @@ window.PETCARE_CONFIG = {
         'register': '/sign-up'
     },
     VIDEOS: {
-        product: 'https://www.youtube.com/watch?v=RGIPiUQ4nq8',
-        team: ''
+        product: 'https://www.youtube.com/watch?v=EGb6ziDJrpw',
+        team: 'https://www.youtube.com/watch?v=F4tU8R-ClHA'
     },
     DEFAULT_LANG: 'es',
     SUPPORTED_LANGS: ['es', 'en']
