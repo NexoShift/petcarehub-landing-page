@@ -11,15 +11,12 @@
 window.PETCARE_CONFIG = {
     APP_URL: 'https://petcarehub-web-application.pages.dev',
     ROUTES: {
-        'login': '/login',
-        'register': '/sign-up',
-        'plan-owner': '/register?role=owner&plan=owner',
-        'plan-pro': '/register?role=vet&plan=professional',
-        'plan-clinic': '/register?role=vet&plan=clinic'
+        'login': '/sign-in',
+        'register': '/sign-up'
     },
     VIDEOS: {
-        product: 'https://www.youtube.com/watch?v=RGIPiUQ4nq8',
-        team: ''
+        product: 'https://www.youtube.com/watch?v=EGb6ziDJrpw',
+        team: 'https://www.youtube.com/watch?v=F4tU8R-ClHA'
     },
     DEFAULT_LANG: 'es',
     SUPPORTED_LANGS: ['es', 'en']

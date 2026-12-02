@@ -254,53 +254,72 @@
           <p data-i18n="plans.lead">Elige el plan según tu perfil. Puedes cambiarlo o cancelarlo cuando quieras.</p>
         </header>
 
-        <div class="pricing">
-          <article class="card plan reveal">
-            <h3 class="plan__name" data-i18n="plans.ownerName">Dueño</h3>
-            <p class="plan__for" data-i18n="plans.ownerFor">Para familias con mascotas</p>
-            <p class="plan__price"><span class="plan__amount">$9</span><span class="plan__period" data-i18n="plans.perMonth">USD / mes</span></p>
-            <ul class="check-list">
-              <li data-i18n="plans.owner1">Hasta 3 mascotas</li>
-              <li data-i18n="plans.owner2">Historial clínico completo</li>
-              <li data-i18n="plans.owner3">Recetas y tratamientos digitales</li>
-              <li data-i18n="plans.owner4">Explicaciones con IA en lenguaje sencillo</li>
-              <li data-i18n="plans.owner5">Análisis visual orientativo</li>
-            </ul>
-            <a class="btn btn--outline btn--block" href="#" data-app-link="plan-owner" data-i18n="plans.choose">Elegir plan</a>
-          </article>
-
-          <article class="card plan plan--featured reveal">
-            <span class="plan__badge" data-i18n="plans.badge">Recomendado</span>
-            <h3 class="plan__name" data-i18n="plans.proName">Profesional</h3>
-            <p class="plan__for" data-i18n="plans.proFor">Para veterinarios independientes</p>
-            <p class="plan__price"><span class="plan__amount">$29</span><span class="plan__period" data-i18n="plans.perMonth">USD / mes</span></p>
-            <ul class="check-list">
-              <li data-i18n="plans.pro1">1 médico veterinario</li>
-              <li data-i18n="plans.pro2">Pacientes ilimitados</li>
-              <li data-i18n="plans.pro3">Consultas, exámenes y recetas</li>
-              <li data-i18n="plans.pro4">Consultas asistidas por IA (CV + LLM)</li>
-              <li data-i18n="plans.pro5">Acceso al historial compartido por el dueño</li>
-            </ul>
-            <a class="btn btn--primary btn--block" href="#" data-app-link="plan-pro" data-i18n="plans.choose">Elegir plan</a>
-          </article>
-
-          <article class="card plan reveal">
-            <h3 class="plan__name" data-i18n="plans.clinicName">Clínica</h3>
-            <p class="plan__for" data-i18n="plans.clinicFor">Para clínicas con varios profesionales</p>
-            <p class="plan__price"><span class="plan__amount">$79</span><span class="plan__period" data-i18n="plans.perMonth">USD / mes</span></p>
-            <ul class="check-list">
-              <li data-i18n="plans.clinic1">Varios veterinarios y consultorios</li>
-              <li data-i18n="plans.clinic2">Todo lo del plan Profesional</li>
-              <li data-i18n="plans.clinic3">Mayor cupo de consultas asistidas por IA</li>
-              <li data-i18n="plans.clinic4">Gestión del equipo de la clínica</li>
-              <li data-i18n="plans.clinic5">Soporte prioritario</li>
-            </ul>
-            <a class="btn btn--outline btn--block" href="#" data-app-link="plan-clinic" data-i18n="plans.choose">Elegir plan</a>
-          </article>
+        <div class="pricing-group reveal">
+          <h3 class="pricing-group__title" data-i18n="plans.ownerGroup">Para dueños de mascotas</h3>
+          <div class="pricing">
+            <article class="card plan reveal">
+              <h3 class="plan__name" data-i18n="plans.ownerBasicName">Dueño Básico</h3>
+              <p class="plan__for" data-i18n="plans.ownerBasicFor">Para quienes cuidan una o dos mascotas</p>
+              <p class="plan__price"><span class="plan__currency">S/</span><span class="plan__amount">19.90</span><span class="plan__period" data-i18n="plans.perMonth">/ mes</span></p>
+              <ul class="check-list">
+                <li data-i18n="plans.ownerBasic1">Hasta 2 mascotas</li>
+                <li data-i18n="plans.ownerBasic2">Historial clínico completo entre clínicas</li>
+                <li data-i18n="plans.ownerBasic3">Recetas y tratamientos digitales</li>
+                <li data-i18n="plans.ownerBasic4">15 análisis con Computer Vision al mes</li>
+                <li data-i18n="plans.ownerBasic5">50 explicaciones con IA (LLM) al mes</li>
+              </ul>
+              <a class="btn btn--outline btn--block" href="#" data-app-link="register" data-i18n="plans.choose">Elegir plan</a>
+            </article>
+            <article class="card plan plan--featured reveal">
+              <span class="plan__badge" data-i18n="plans.badge">Recomendado</span>
+              <h3 class="plan__name" data-i18n="plans.ownerPremiumName">Dueño Premium</h3>
+              <p class="plan__for" data-i18n="plans.ownerPremiumFor">Para familias con varias mascotas</p>
+              <p class="plan__price"><span class="plan__currency">S/</span><span class="plan__amount">29.90</span><span class="plan__period" data-i18n="plans.perMonth">/ mes</span></p>
+              <ul class="check-list">
+                <li data-i18n="plans.ownerPremium1">Hasta 6 mascotas</li>
+                <li data-i18n="plans.ownerPremium2">Todo lo del plan Dueño Básico</li>
+                <li data-i18n="plans.ownerPremium3">40 análisis con Computer Vision al mes</li>
+                <li data-i18n="plans.ownerPremium4">150 explicaciones con IA (LLM) al mes</li>
+              </ul>
+              <a class="btn btn--primary btn--block" href="#" data-app-link="register" data-i18n="plans.choose">Elegir plan</a>
+            </article>
+          </div>
         </div>
 
+        <div class="pricing-group reveal">
+          <h3 class="pricing-group__title" data-i18n="plans.clinicGroup">Para clínicas veterinarias</h3>
+          <div class="pricing">
+            <article class="card plan reveal">
+              <h3 class="plan__name" data-i18n="plans.clinicBasicName">Clínica Básico</h3>
+              <p class="plan__for" data-i18n="plans.clinicBasicFor">Para clínicas pequeñas</p>
+              <p class="plan__price"><span class="plan__currency">S/</span><span class="plan__amount">400</span><span class="plan__period" data-i18n="plans.perMonth">/ mes</span></p>
+              <ul class="check-list">
+                <li data-i18n="plans.clinicBasic1">Hasta 4 médicos veterinarios</li>
+                <li data-i18n="plans.clinicBasic2">Consultas, exámenes y recetas</li>
+                <li data-i18n="plans.clinicBasic3">Acceso al historial compartido por el dueño</li>
+                <li data-i18n="plans.clinicBasic4">100 análisis con Computer Vision al mes</li>
+                <li data-i18n="plans.clinicBasic5">300 consultas asistidas por LLM al mes</li>
+              </ul>
+              <a class="btn btn--outline btn--block" href="#" data-app-link="register" data-i18n="plans.choose">Elegir plan</a>
+            </article>
+            <article class="card plan plan--featured reveal">
+              <span class="plan__badge" data-i18n="plans.badge">Recomendado</span>
+              <h3 class="plan__name" data-i18n="plans.clinicPremiumName">Clínica Premium</h3>
+              <p class="plan__for" data-i18n="plans.clinicPremiumFor">Para clínicas con varios profesionales</p>
+              <p class="plan__price"><span class="plan__currency">S/</span><span class="plan__amount">900</span><span class="plan__period" data-i18n="plans.perMonth">/ mes</span></p>
+              <ul class="check-list">
+                <li data-i18n="plans.clinicPremium1">Hasta 10 médicos veterinarios</li>
+                <li data-i18n="plans.clinicPremium2">Todo lo del plan Clínica Básico</li>
+                <li data-i18n="plans.clinicPremium3">300 análisis con Computer Vision al mes</li>
+                <li data-i18n="plans.clinicPremium4">1000 consultas asistidas por LLM al mes</li>
+                <li data-i18n="plans.clinicPremium5">Gestión del equipo de la clínica</li>
+              </ul>
+              <a class="btn btn--primary btn--block" href="#" data-app-link="register" data-i18n="plans.choose">Elegir plan</a>
+            </article>
+          </div>
+        </div>
         <div class="pricing__notes reveal">
-          <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span data-i18n="plans.note1">Usar Computer Vision, LLM o ambos en una misma consulta cuenta como una sola consulta asistida.</span></p>
+          <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span data-i18n="plans.note1">Los créditos de Computer Vision y LLM son independientes y se renuevan cada mes con tu plan.</span></p>
           <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span data-i18n="plans.note2">Suscripción directa, sin emisión de comprobantes SUNAT.</span></p>
         </div>
       </div>

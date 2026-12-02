@@ -96,6 +96,30 @@
   color: var(--color-info);
 }
 
+.pricing-group + .pricing-group {
+  margin-top: var(--space-6);
+}
+
+.pricing-group__title {
+  margin-bottom: var(--space-4);
+  text-align: center;
+  font-size: 1.125rem;
+  color: var(--color-text-muted);
+}
+
+.pricing-group .pricing {
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.plan__currency {
+  align-self: flex-start;
+  margin-top: 6px;
+  font-size: 1.25rem;
+  font-weight: var(--fw-bold);
+}
+
 @media (max-width: 960px) {
   .pricing__notes {
     max-width: 440px;
@@ -106,7 +130,8 @@
     justify-content: flex-start;
   }
 
-  .pricing {
+  .pricing,
+  .pricing-group .pricing {
     grid-template-columns: 1fr;
     max-width: 440px;
     margin-inline: auto;
