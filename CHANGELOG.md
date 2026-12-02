@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Plans aligned with the backend catalog: Owner Basic (S/ 19.90), Owner Premium (S/ 29.90), Clinic Basic (S/ 400) and Clinic Premium (S/ 900), grouped by pet owners and clinics, with their pet/veterinarian limits and monthly Computer Vision and LLM credits.
 - Prices are shown in Peruvian soles (PEN) instead of US dollars, also in the Terms of Service.
 - Plans note now explains that Computer Vision and LLM credits are separate.
+- Links About the team and About the product
 
 ### Removed
 
